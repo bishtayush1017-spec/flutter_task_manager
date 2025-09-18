@@ -2,7 +2,7 @@ import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
-import 'package:firebase_project/add_new_task.dart';
+import 'package:task_manager/add_new_task.dart';
 import 'package:task_manager/utils.dart';
 import 'package:task_manager/widgets/task_card.dart';
 import 'package:intl/intl.dart';

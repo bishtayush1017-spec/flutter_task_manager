@@ -1,7 +1,7 @@
 import 'package:firebase_auth/firebase_auth.dart';
-import 'package:firebase_project/home_page.dart';
+import 'package:task_manager/home_page.dart';
 import 'package:flutter/material.dart';
-import 'package:firebase_project/signup_page.dart';
+import 'package:task_manager/signup_page.dart';
 
 class LoginPage extends StatefulWidget {
   const LoginPage({super.key});

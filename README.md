@@ -1,16 +1,44 @@
-# firebase_project
+# 📝 Flutter Task Manager  
 
-A new Flutter project.
+A sleek and intuitive **Task Manager app** built with **Flutter**, designed to help you organize your daily activities, boost productivity, and stay on top of your goals. 🚀  
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## ✨ Features  
 
-A few resources to get you started if this is your first Flutter project:
+- ✅ Create and delete tasks    
+- 🏷️ Categorize tasks with labels
+- 💾 Persistent storage (keeps your tasks safe)  
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 📸 Screenshots  
+[![Screenshot 1](https://via.placeholder.com/200x400.png?text=Screenshot+1)](screenshots/Screenshot1.jpg)
+[![Screenshot 2](https://via.placeholder.com/200x400.png?text=Screenshot+2)](screenshots/Screenshot2.jpg)
+[![Screenshot 3](https://via.placeholder.com/200x400.png?text=Screenshot+3)](screenshots/Screenshot3.jpg)
+
+---
+
+## 🛠️ Tech Stack  
+
+- **Flutter** – Cross-platform UI framework  
+- **Dart** – Programming language 
+- **Firebase** – (Data persistence – keep your tasks in saved)  
+
+---
+  
+
+### Installation  
+
+```bash
+# Clone this repository
+git clone https://github.com/bishtayush1017-spec/flutter_task_manager.git  
+
+# Navigate to the project folder
+cd flutter_task_manager  
+
+# Install dependencies
+flutter pub get  
+
+# Run the app
+flutter run  

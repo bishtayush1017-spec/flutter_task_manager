@@ -23,7 +23,7 @@ A sleek and intuitive **Task Manager app** built with **Flutter**, designed to h
 
 - **Flutter** – Cross-platform UI framework  
 - **Dart** – Programming language 
-- **Firebase** – (Data persistence – keep your tasks in saved)  
+- **Firebase** – (Data persistence – keep your tasks saved)  
 
 ---
   
